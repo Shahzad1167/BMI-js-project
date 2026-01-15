@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #f4f6f8;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #222;
+            color: #fff;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        /* MAIN */
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .bmi-box {
+            background-color: #fff;
+            padding: 30px;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .bmi-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .bmi-box label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .bmi-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .bmi-box button {
+            width: 100%;
+            padding: 10px;
+            background-color: #222;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .bmi-box button:hover {
+            background-color: #444;
+        }
+
+        .result {
+            margin-top: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">MyWebsite</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">BMI</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+        <div class="bmi-box">
+            <h2>BMI Calculator</h2>
+
+            <form id="bmiForm">
+                <label for="weight">Weight (kg)</label>
+                <input type="number" id="weight" required>
+
+                <label for="height">Height (cm)</label>
+                <input type="number" id="height" required>
+
+                <button type="submit">Calculate BMI</button>
+
+                <div class="result" id="result"></div>
+            </form>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 MyWebsite. All rights reserved.
+    </footer>
+
+    <!-- JS -->
+   <script src="bmi.js"></script>
+
+</body>
+</html>
