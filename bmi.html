@@ -53,6 +53,19 @@
             align-items: center;
             padding: 30px;
         }
+        .mainpage{
+            display: flex;
+            flex-direction: column;
+        }
+        .info{
+            margin-top: 20px;
+            background-color: #fff;
+            padding: 30px;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
 
         .bmi-box {
             background-color: #fff;
@@ -61,6 +74,15 @@
             max-width: 400px;
             border-radius: 8px;
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .below{
+            background-color: red;
+        }
+        .normal{
+            background-color: green;
+        }
+        .above{
+            background-color: red;
         }
 
         .bmi-box h2 {
@@ -126,7 +148,7 @@
     </nav>
 
     <!-- MAIN -->
-    <main>
+    <main class="mainpage">
         <div class="bmi-box">
             <h2>BMI Calculator</h2>
 
@@ -140,7 +162,13 @@
                 <button type="submit">Calculate BMI</button>
 
                 <div class="result" id="result"></div>
+                <div class="update" id="update"></div>
             </form>
+        </div>
+        <div class="info">
+             <p class="below"><strong>Below 18.5:</strong> Underweight (below healthy range)</p>
+             <p class="normal"><strong>18.5 – 24.9:</strong> Healthy weight (good BMI range)</p>
+             <p class="above"><strong>25 and above:</strong> Overweight (higher than healthy range)</p>
         </div>
     </main>
 
